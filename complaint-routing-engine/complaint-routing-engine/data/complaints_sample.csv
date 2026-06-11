@@ -1,0 +1,31 @@
+complaint_id,text,category,priority,assigned_team,sla_hours,status,created_at
+C001,"My internet connection has been down for 3 days and I've already called twice. This is completely unacceptable!",Network,High,Network_Support,4,Open,2024-01-15 09:00:00
+C002,"I was charged twice for my monthly subscription. Please refund the duplicate charge immediately.",Billing,High,Billing_Team,8,Open,2024-01-15 09:15:00
+C003,"The app keeps crashing when I try to open my account settings on iOS 17.",Technical,Medium,Mobile_Dev,24,Open,2024-01-15 09:30:00
+C004,"I've been waiting 45 minutes for a customer service representative. This wait time is ridiculous.",Service_Quality,Medium,Customer_Care,12,Open,2024-01-15 10:00:00
+C005,"My account was suspended without any prior notice or explanation. I need this resolved urgently.",Account,Critical,Account_Management,2,Open,2024-01-15 10:15:00
+C006,"The new website update is very confusing and I can't find where to pay my bill.",UX_Feedback,Low,Product_Team,48,Open,2024-01-15 10:30:00
+C007,"I was promised a discount 2 months ago but it has never been applied to my account.",Billing,Medium,Billing_Team,24,Open,2024-01-15 11:00:00
+C008,"My router is showing red lights even after restarting it multiple times. Still no service.",Network,High,Network_Support,4,Open,2024-01-15 11:15:00
+C009,"I want to cancel my subscription and get a refund for the remaining months.",Cancellation,Medium,Retention_Team,24,Open,2024-01-15 11:30:00
+C010,"Someone made unauthorized purchases on my account. I think I've been hacked!",Security,Critical,Security_Team,1,Open,2024-01-15 12:00:00
+C011,"The streaming quality is terrible, keeps buffering every few seconds on all devices.",Technical,Medium,Technical_Support,24,Open,2024-01-15 12:15:00
+C012,"I received a bill for $500 which is way more than my usual $50 plan. Something is very wrong.",Billing,Critical,Billing_Team,2,Open,2024-01-15 12:30:00
+C013,"Your technician visited yesterday but the problem still isn't fixed. Second visit needed.",Field_Service,High,Field_Ops,8,Open,2024-01-15 13:00:00
+C014,"I'd like to upgrade my plan to the premium tier. Can you help with this?",Sales,Low,Sales_Team,48,Open,2024-01-15 13:15:00
+C015,"Login page is broken. I keep getting error 500 when I try to sign in.",Technical,High,Web_Dev,4,Open,2024-01-15 13:30:00
+C016,"Received a threatening letter from collections for a bill I already paid last month.",Billing,Critical,Billing_Team,2,Open,2024-01-15 14:00:00
+C017,"My data usage seems way higher than normal, but I haven't changed how I use it.",Account,Medium,Account_Management,24,Open,2024-01-15 14:15:00
+C018,"The chatbot is useless and keeps giving me wrong information about my plan.",Service_Quality,Low,Digital_Support,48,Open,2024-01-15 14:30:00
+C019,"Outage in my entire neighborhood since this morning, none of my neighbors have service either.",Network,Critical,NOC_Team,1,Open,2024-01-15 15:00:00
+C020,"I need to update my address and phone number on the account.",Account,Low,Account_Management,48,Open,2024-01-15 15:15:00
+C021,"Speed test shows 2 Mbps but I'm paying for 500 Mbps fiber plan. Completely misleading!",Network,High,Network_Support,4,Open,2024-01-15 15:30:00
+C022,"Got overcharged for a technician visit that was supposed to be free.",Billing,Medium,Billing_Team,24,Open,2024-01-15 16:00:00
+C023,"Mobile app doesn't work on Android 14. It worked fine before the latest update.",Technical,Medium,Mobile_Dev,24,Open,2024-01-15 16:15:00
+C024,"I've been a customer for 10 years and this is the worst service I've ever received.",Service_Quality,Medium,Customer_Care,12,Open,2024-01-15 16:30:00
+C025,"Password reset emails never arrive in my inbox. Checked spam too.",Technical,Medium,Web_Dev,24,Open,2024-01-15 17:00:00
+C026,"Being charged for a premium channel package I never subscribed to.",Billing,High,Billing_Team,8,Open,2024-01-15 17:15:00
+C027,"Service completely down in my office building affecting 50+ employees. Need urgent fix.",Network,Critical,NOC_Team,1,Open,2024-01-15 17:30:00
+C028,"The installation team was unprofessional and left my home in a mess.",Field_Service,Medium,Field_Ops,24,Open,2024-01-15 18:00:00
+C029,"I think my account password was changed by someone else. Please help!",Security,Critical,Security_Team,1,Open,2024-01-15 18:15:00
+C030,"Requesting invoice copy for last 6 months for business expense purposes.",Account,Low,Account_Management,48,Open,2024-01-15 18:30:00
